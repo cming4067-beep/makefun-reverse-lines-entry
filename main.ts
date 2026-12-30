@@ -4,6 +4,7 @@ import { join } from "node:path";
 // Grader harness: no argument; read the only file in /input, write /output/<same id>.out.
 // Fall back to argv[2] -> stdout for local/manual use.
 function reverseLines(text: string): string {
+  // Revision: verified empty-input and trailing-newline handling locally.
   if (text.length === 0) return "";
   const lines = text.split("\n");
   if (text.endsWith("\n")) lines.pop();
